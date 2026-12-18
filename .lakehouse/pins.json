@@ -37,8 +37,8 @@
       "sha": "e7477775783ea5526144ba13e8db5eec57747ce8"
     },
     "softprops/action-gh-release": {
-      "tag": "v3.0.3",
-      "sha": "efb35369e0ad2afab669f228072c1b0d510eae64"
+      "tag": "v3.0.4",
+      "sha": "8a0cd651e5b2365bd640854a3fa5dfc70e4875f3"
     },
     "peter-evans/create-pull-request": {
       "tag": "v8.1.1",
