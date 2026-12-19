@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1
+
+### Patch Changes
+
+- [#44](https://github.com/LakeHouse-LLP/Template-LakeHouse-Widget/pull/44) [`db50fce`](https://github.com/LakeHouse-LLP/Template-LakeHouse-Widget/commit/db50fceab015b55977404d48402b1060cb0a5763) Thanks [@zsenarchitect](https://github.com/zsenarchitect)! - Align the github/codeql-action pin in .lakehouse/pins.json with the v4.39.1 SHA already used by the workflows on main, so check:pins passes again.
+
+- [#38](https://github.com/LakeHouse-LLP/Template-LakeHouse-Widget/pull/38) [`3a6001c`](https://github.com/LakeHouse-LLP/Template-LakeHouse-Widget/commit/3a6001c42e2e8e21b65a1c609fb202d1ee6e0aa0) Thanks [@zsenarchitect](https://github.com/zsenarchitect)! - Sync widget.json version during the changesets version step so version PRs keep check:widget green.
+
 ## 0.1.0
 
 ### Minor Changes
