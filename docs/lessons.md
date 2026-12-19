@@ -88,3 +88,11 @@ Status values: `open` | `fixed` | `promoted`
 | **Lesson** | Dependabot github-actions PRs change workflow SHAs only. Merging the codeql-action 4.39.1 bumps (#29, #30, #31) without updating `.lakehouse/pins.json` left main failing `check:pins`, which blocked every later PR in guards and version-pr. CodeQL sub-actions (init, analyze, upload-sarif) also arrive as separate PRs, so a single one leaves the workflow on mixed versions and analyze fails. |
 | **Action** | Aligned the codeql-action pin to the workflow SHA already on main (v4.39.1). Before merging any github-actions Dependabot PR, add a pins.json sync commit to its branch. CodeQL bumps need all sub-actions updated together, not one PR at a time. |
 | **Status** | `fixed` (pins alignment PR); CodeQL grouping still `open` |
+
+### 2026-12-19 - CodeQL sub-action bumps integrated in one PR
+
+| | |
+| --- | --- |
+| **Lesson** | The codeql-action 4.39.3 bump arrived as three Dependabot PRs (init, analyze, upload-sarif). Each alone leaves mixed versions in the workflows and a pins.json mismatch, so none could merge singly. |
+| **Action** | Integrated all three sub-actions plus the pins.json sync in one PR (TODO-10318, owner authorized the workflow edit). Future codeql-action bumps should be grouped or integrated the same way. |
+| **Status** | `fixed` (this PR) |
