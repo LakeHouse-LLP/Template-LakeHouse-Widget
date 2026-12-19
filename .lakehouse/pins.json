@@ -25,8 +25,8 @@
       "sha": "949feb2413d6458794dcd2491c4babbbce0c15c1"
     },
     "github/codeql-action": {
-      "tag": "v4.38.3",
-      "sha": "24c54180a607b1449ed407dd24f251e4e9147c8d"
+      "tag": "v4.39.1",
+      "sha": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370"
     },
     "ossf/scorecard-action": {
       "tag": "v2.5.0",
@@ -37,12 +37,12 @@
       "sha": "e7477775783ea5526144ba13e8db5eec57747ce8"
     },
     "softprops/action-gh-release": {
-      "tag": "v3.0.3",
-      "sha": "efb35369e0ad2afab669f228072c1b0d510eae64"
+      "tag": "v3.0.4",
+      "sha": "8a0cd651e5b2365bd640854a3fa5dfc70e4875f3"
     },
     "peter-evans/create-pull-request": {
-      "tag": "v8.1.1",
-      "sha": "5f6978faf089d4d20b00c7766989d076bb2fc7f1"
+      "tag": "v8.1.2",
+      "sha": "15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8"
     },
     "changesets/action": {
       "tag": "v2.1.2",
