@@ -21,24 +21,24 @@
       "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1"
     },
     "actions/setup-node": {
-      "tag": "v7.1.0",
-      "sha": "949feb2413d6458794dcd2491c4babbbce0c15c1"
+      "tag": "v7.2.0",
+      "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
     },
     "github/codeql-action": {
-      "tag": "v4.39.3",
-      "sha": "33d7b85da1a04171e211befe2c739303b9a4c066"
+      "tag": "v4.39.7",
+      "sha": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c"
     },
     "ossf/scorecard-action": {
-      "tag": "v2.5.0",
-      "sha": "fa7117db83c52d787ae5a89f350999701505d78e"
+      "tag": "v2.6.0",
+      "sha": "23f22cd43608bae7a1f1fa2603d7314dee9538a5"
     },
     "lycheeverse/lychee-action": {
       "tag": "v2.9.0",
       "sha": "e7477775783ea5526144ba13e8db5eec57747ce8"
     },
     "softprops/action-gh-release": {
-      "tag": "v3.0.4",
-      "sha": "8a0cd651e5b2365bd640854a3fa5dfc70e4875f3"
+      "tag": "v3.0.6",
+      "sha": "76df9a0d4636bcedaa4271df5a97749b18adabf5"
     },
     "peter-evans/create-pull-request": {
       "tag": "v8.1.2",
